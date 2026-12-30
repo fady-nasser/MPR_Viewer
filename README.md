@@ -69,6 +69,11 @@ python main.py
 - **Local paths are hard-coded.** `main.py` sets the default model path and the temporary-file folder (`self.model_path`, `self.temp_save_path`, and the DICOM output folder) to directories on the original developer's `D:` drive. Edit these to valid local paths before running the AI or DICOM features.
 - Research and educational use only; not for clinical use.
 
-## Author
+## Authors
 
-Fady Nasser, B.Sc. Systems and Biomedical Engineering, Cairo University.
+Developed at the Faculty of Engineering, Cairo University, by:
+
+- Fady Nasser
+- Seifeldin Amr
+- Joyce Wael
+- Islam Elrefaey
