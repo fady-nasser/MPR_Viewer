@@ -67,7 +67,7 @@ python main.py
 
 - **Model weights are not included.** The classifier expects a Keras `.h5` file (`nifti_orientation_classifier_full_model.h5`) which is not in this repository, so the AI features need your own model file (select it with *Change AI Model*).
 - **Local paths are hard-coded.** `main.py` sets the default model path and the temporary-file folder (`self.model_path`, `self.temp_save_path`, and the DICOM output folder) to directories on the original developer's `D:` drive. Edit these to valid local paths before running the AI or DICOM features.
-- Research and educational use only; not for clinical use.
+- Research and educational use only; not for clinical use (see also the license below).
 
 ## Authors
 
@@ -77,3 +77,7 @@ Developed at the Faculty of Engineering, Cairo University, by:
 - Seifeldin Amr
 - Joyce Wael
 - Islam Elrefaey
+
+## License
+
+Released under the [MIT License](LICENSE).
